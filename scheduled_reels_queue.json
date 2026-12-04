@@ -1249,7 +1249,11 @@
     "id": "reel_136",
     "video_path": "reels/reel_136.mp4",
     "caption": "Burnout isn't proof that you're weak; it's proof you've been carrying chaos for way too long. Close that laptop, take a breath, and remember who you are. Share this with someone who needs a reset today. #WorkStress #BurnoutRecovery #StartingOver #BaateinUncut #SelfCare",
-    "status": "pending",
-    "created_at": "2026-12-04 19:35:32"
+    "status": "failed",
+    "created_at": "2026-12-04 19:35:32",
+    "publisher": "instagram_only",
+    "publishing_started_at": "2026-12-04T19:35:35+00:00",
+    "last_error": "Error validating access token: Session has expired on Saturday, 31-Oct-26 00:52:54 PDT. The current time is Friday, 04-Dec-26 11:35:35 PST.",
+    "failed_at": "2026-12-04T19:35:36+00:00"
   }
 ]
