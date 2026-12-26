@@ -1656,7 +1656,11 @@
     "id": "reel_173",
     "video_path": "reels/reel_173.mp4",
     "caption": "Life is entirely too short to spend it overthinking bad days and weird vibes. Put your favorite song on repeat and go make some noise. Share this with a friend who needs a quick reality check today! #baateinuncut #liveinthemoment #moveforward #maincharacterenergy",
-    "status": "pending",
-    "created_at": "2026-12-26 16:45:59"
+    "status": "failed",
+    "created_at": "2026-12-26 16:45:59",
+    "publisher": "instagram_only",
+    "publishing_started_at": "2026-12-26T16:46:02+00:00",
+    "last_error": "Error validating access token: Session has expired on Saturday, 31-Oct-26 00:52:54 PDT. The current time is Saturday, 26-Dec-26 08:46:02 PST.",
+    "failed_at": "2026-12-26T16:46:02+00:00"
   }
 ]
