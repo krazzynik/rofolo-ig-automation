@@ -1678,7 +1678,11 @@
     "id": "reel_175",
     "video_path": "reels/reel_175.mp4",
     "caption": "Consider this your official sign to stop sulking and start shining. Your story isn't over just because one minor character walked out. Send this to a friend who needs a gentle push today. #BaateinUncut #BounceBack #GlowUp #SelfLove #Motivation",
-    "status": "pending",
-    "created_at": "2026-12-27 17:18:11"
+    "status": "failed",
+    "created_at": "2026-12-27 17:18:11",
+    "publisher": "instagram_only",
+    "publishing_started_at": "2026-12-27T17:18:14+00:00",
+    "last_error": "Error validating access token: Session has expired on Saturday, 31-Oct-26 00:52:54 PDT. The current time is Sunday, 27-Dec-26 09:18:14 PST.",
+    "failed_at": "2026-12-27T17:18:14+00:00"
   }
 ]
