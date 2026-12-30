@@ -1722,7 +1722,11 @@
     "id": "reel_179",
     "video_path": "reels/reel_179.mp4",
     "caption": "Being in a room full of people and feeling alone is exhausting, but the right ones will match your frequency without you having to tone down your weird. Send this to the friend who gets your quiet side and your unhinged side equally. #BaateinUncut #YourTribe #RealTalk #FriendshipVibes #MindsetMatters",
-    "status": "pending",
-    "created_at": "2026-12-30 10:08:20"
+    "status": "failed",
+    "created_at": "2026-12-30 10:08:20",
+    "publisher": "instagram_only",
+    "publishing_started_at": "2026-12-30T10:08:23+00:00",
+    "last_error": "Error validating access token: Session has expired on Saturday, 31-Oct-26 00:52:54 PDT. The current time is Wednesday, 30-Dec-26 02:08:23 PST.",
+    "failed_at": "2026-12-30T10:08:23+00:00"
   }
 ]
